@@ -21,5 +21,10 @@ pipeline {
                 sh './mvnw test'
             }
         }
+        stage('Docker Build') {
+            steps {
+                sh 'docker build -t employee-management-system:1.0 .'
+    }
+}
     }
 }
